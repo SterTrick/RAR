@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Catálogo RAЯ Backline</title>
+    <link href="Catalogo.css" rel="stylesheet" /> <!-- Aquí se incluye el href para los estilos -->
+    <script src="jquery-migrate-1.4.1.js"></script>
+    <script src="Catalogo.js"></script>
+    <link rel="icon" href="/Logo_RAR_Negro (1).png" type="imagen/jpeg">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo" aria-label="LightRental logo">
+                <!-- Light bulb icon SVG -->
+                <a href="../index.html" class="logo">RAЯ Backline</a>
+            </div>
+            <ul class="nav-menu" role="menubar">
+                <li role="none"><a href="../1Catalogo/Catalogo.html" role="menuitem">Catálogo</a></li>
+                <li role="none"><a href="../3Contacto/Contacto.html" role="menuitem">Contacto</a></li>
+                <li role="none"><a href="../3Contacto/RegSol.html" role="menuitem">Cotiza</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="content-wrapper">
+        <aside class="filter-section" aria-label="Filtro de Alquileres">
+            <h3>Productos para alquilar</h3>
+            <label for="equipment-type">Tipo de Equipo</label>
+            <select id="equipment-type" name="equipment-type" class="category_list"
+                aria-label="Seleccionar tipo de equipo">
+                <option value="All">Todos tipo de equipos</option>
+                <option value="ParLed" class="category_item" category="ParLed">Par LED</option>
+                <option value="Laser" class="category_item" category="Laser">Laser</option>
+                <option value="Barras" class="category_item" category="Barras">Barras</option>
+                <option value="CMovil" class="category_item" category="CMovil">Cabeza móvil</option>
+                <option value="MHumo" class="category_item" category="MHumo">Máquina de humo</option>
+                <option value="MBurbujas" class="category_item" category="MBurbujas">Máquina de Burbujas 3 en 1</option>
+                <option value="Estructuras" class="category_item" category="Estructuras">Estructuras</option>
+                <option value="Controlador" class="category_item" category="Controlador">Controlador</option>
+            </select>
+        </aside>
+
+        <section class="rental-list" aria-label="Rental Equipment List">
+            <article class="rental-card" value="ParLed" category="ParLed" onclick="location.href='1.LP001.html'">
+                <img src="./Imagenes/1LP001.png" alt="Par LED LP001 RGBW" />
+                <div>
+                    <h4>Par LED BIGDipper LP001</h4>
+                    <p>Duración: 1 día</p>
+                    <p>Valor: $45.000</p>
+                </div>
+            </article>
+
+            <article class="rental-card" value="ParLed" category="ParLed" onclick="location.href='2.LPC007.html'">
+                <img src="./Imagenes/2LPC007.png" alt="Par LED LPC007 RGB" />
+                <div>
+                    <h4>Par LED LPC007 RGB</h4>
+                    <p>Duración: 1 día</p>
+                    <p>Valor: $45.000</p>
+                </div>
+            </article>
+
+            <article class="rental-card" value="Laser" category="Laser" onclick="location.href='3.B500.html'">
+                <img src="./Imagenes/3.B500.JPG" alt="LASER Azul Big Dipper B500mw" />
+                <div>
+                    <h4>LASER Azul Big Dipper B500mw</h4>
+                    <p>Duración: 1 día</p>
+                    <p>Valor: $100.000</p>
+                </div>
+            </article>
+
+            <article class="rental-card" value="Laser" category="Laser" onclick="location.href='4.Laser4.html'">
+                <img src="./Imagenes/4.laser.JPG" alt="LASER x4  FULL RGB" />
+                <div>
+                    <h4>LASER x4 FULL RGB</h4>
+                    <p>Duración: 1 día</p>
+                    <p>Valor: $200.000</p>
+                </div>
+            </article>
+
+            <article class="rental-card" value="Laser" category="Laser" onclick="location.href='5.Laser2.html'">
+                <img src="./Imagenes/5.Laser2.jpg" alt="LASER x2  FULL RGB" />
+                <div>
+                    <h4>LASER x2 FULL RGB</h4>
+                    <p>Duración: 1 día</p>
+                    <p>Valor: $150.000</p>
+                </div>
+            </article>
+
+            <article class="rental-card" value="Laser" category="Laser" onclick="location.href='6.Derby.html'">
+                <img src="./Imagenes/6.Derby.jpg" alt="DERBY 4 en 1" />
+                <div>
+                    <h4>Derby 5 en 1</h4>
+                    <p>Duración: 1 día</p>
+                    <p>Valor: $150.000</p>
+                </div>
+            </article>
+
+            <article class="rental-card" value="Barras" category="Barras" onclick="location.href='7.LEDStormy.html'">
+                <img src="./Imagenes/7.LEDStormy.jpg" alt="LED PIXEL 352 RGBW STORMY" />
+                <div>
+                    <h4>LED PIXEL 352 RGBW STORMY</h4>
+                    <p>Duración: 1 día</p>
+                    <p>Valor: $80.000</p>
+                </div>
+            </article>
+
+            <article class="rental-card" value="Barras" category="Barras" onclick="location.href='8.Led24S.html'">
+                <img src="./Imagenes/8.LED24LZUV.jpg" alt="LED 24x3W Luz calida + UV" />
+                <div>
+                    <h4>LED 24x3W Luz calida + UV</h4>
+                    <p>Duración: 1 día</p>
+                    <p>Valor: $60.000</p>
+                </div>
+            </article>
+
+            <article class="rental-card" value="Barras" category="Barras" onclick="location.href='9.LEdWash.html'">
+                <img src="./Imagenes/9.LEdWash.jpg" alt="LED WASH 24x18W full rgbw + UV/Calidad" />
+                <div>
+                    <h4>LED WASH 24x18W full rgbw + UV/Calidad</h4>
+                    <p>Duración: 1 día</p>
+                    <p>Valor: $120.000</p>
+                </div>
+            </article>
+
+            <article class="rental-card" value="Barras" category="Barras" onclick="location.href='10.LED.html'">
+                <img src="./Imagenes/10.BLED.jpg" alt="LED" />
+                <div>
+                    <h4>FX 5050 BAR</h4>
+                    <p>Duración: 1 día</p>
+                    <p>Valor: $180.000</p>
+                </div>
+            </article>
+
+            <article class="rental-card" value="CMovil" category="CMovil" onclick="location.href='11.Beam.html'">
+                <img src="./Imagenes/11.Beam.jpg" alt="Beam LED 150W Equinox" />
+                <div>
+                    <h4>Beam LED 150W Equinox</h4>
+                    <p>Duración: 1 día</p>
+                    <p>Valor: $180.000</p>
+                </div>
+            </article>
+
+            <article class="rental-card" value="MHumo" category="MHumo" onclick="location.href='12.MHL.html'">
+                <img src="./Imagenes/12.MHL.jpg" alt="Maquina de humo" />
+                <div>
+                    <h4>Máquina de humo</h4>
+                    <p>Duración: 1 día</p>
+                    <p>Valor: $230.000</p>
+                </div>
+            </article>
+
+            <article class="rental-card" value="MBurbujas" category="MBurbujas" onclick="location.href='13.MH31.html'">
+                <img src="./Imagenes/13.MH31.jpg" alt="Máquina Eurolight SV440 (3 en 1: burbujas, humo y luces)" />
+                <div>
+                    <h4>Máquina Eurolight SV440 (3 en 1: burbujas, humo y luces)</h4>
+                    <p>Duración: 1 día</p>
+                    <p>Valor: $230.000</p>
+                </div>
+            </article>
+
+            <article class="rental-card" value="Estructuras" category="Estructuras"
+                onclick="location.href='14.Estr.html'">
+                <img src="./Imagenes/14.Est.jpg" alt="Estructura de iluminación Eurolight con barras laterales" />
+                <div>
+                    <h4>Estructura de iluminación Eurolight con barras laterales</h4>
+                    <p>Duración: 1 día</p>
+                    <p>Valor: $100.000</p>
+                </div>
+            </article>
+
+            <article class="rental-card" value="Controlador" category="Controlador"
+                onclick="location.href='15.Control.html'">
+                <img src="./Imagenes/15.Control.jpg" alt="Controlador DMX 384B" />
+                <div>
+                    <h4>Controlador DMX 384B</h4>
+                    <p>Duración: 1 día</p>
+                    <p>Valor: $100.000</p>
+                </div>
+            </article>
+
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>© 2025 RAЯ BACKLINE. Todos los derechos reservados.</p>
+            <ul class="footer-links" role="list">
+                <li><a href="../3Contacto/Terminos.html">Terminos y condiciones</a></li>
+            </ul>
+            <div class="social-icons" aria-label="Social Media Links">
+                <!-- Facebook SVG icon -->
+                <a href="https://www.facebook.com/people/RAR-Backline/61580618065451/?rdid=t66fT6rvtowv1ZBW&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F173iN1dUJ5%2F"
+                    aria-label="Facebook">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <path
+                            d="M22.675 0h-21.35C.59 0 0 .59 0 1.318v21.364C0 23.41.59 24 1.325 24H12v-9.294H9.294v-3.622H12V8.41c0-2.662 1.628-4.11 4.01-4.11 1.157 0 2.154.086 2.445.124v2.836h-1.679c-1.318 0-1.57.627-1.57 1.546v2.02h3.133l-.408 3.622h-2.726V24h5.344c.735 0 1.325-.59 1.325-1.318V1.318C24 .59 23.41 0 22.675 0z" />
+                    </svg>
+                </a>
+                <!-- Instagram SVG icon -->
+                <a href="https://www.instagram.com/juniorcontreras_vivo?igsh=MWpubHFkejlvZTRlYw=="
+                    aria-label="Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <path
+                            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

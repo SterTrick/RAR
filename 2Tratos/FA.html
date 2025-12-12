@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RAЯ Backline Solicitud de alquiler</title>
+  <link rel="stylesheet" href="FA.css"> <!-- Enlace a la hoja de estilos -->
+  <link rel="icon" href="/Logo_RAR_Negro (1).png" type="imagen/jpeg">
+</head>
+
+<body>
+  <header>
+    <nav>
+      <div class="logo" aria-label="LightRental logo">
+        <!-- Light bulb icon SVG -->
+        <a href="../index.html" class="logo">RAЯ Backline</a>
+      </div>
+      <ul class="nav-menu" role="menubar">
+        <li role="none"><a href="../1Catalogo/Catalogo.html" role="menuitem">Catálogo</a></li>
+        <li role="none"><a href="../3Contacto/Contacto.html" role="menuitem">Contacto</a></li>
+        <li role="none"><a href="../3Contacto/RegSol.html" role="menuitem">Cotiza</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <form id="rental-form">
+      <div class="form-container">
+        <section class="form-section equipment-details" class="box" aria-labelledby="equipment-details-heading">
+          <h1>Solicitud de alquiler</h1>
+          <p>Por favor, complete el formulario a continuación para solicitar un alquiler e indique el equipo de interés.
+          </p>
+          <h2 id="equipment-details-heading">Detalles del arrendador</h2>
+
+          <label for="responsable">Nombre completo</label>
+          <input type="text" id="responsable" name="responsable" placeholder="Ingrese nombres" required />
+
+          <label for="tipo-documento">Tipo de documento de identidad</label>
+          <select id="tipo-documento" name="tipo-documento" aria-label="Seleccionar tipo de documento" required>
+            <option value="">Seleccione tipo de documento</option>
+            <option value="Cédula de ciudadanía">Cédula de ciudadanía</option>
+            <option value="Cédula de extranjería">Cédula de extranjería</option>
+            <option value="Pasaporte">Pasaporte</option>
+            <option value="NIT">NIT</option>
+          </select>
+
+          <label for="DNI">Documento de identidad</label>
+          <input type="text" id="DNI" name="DNI" placeholder="Ingrese documento" required />
+
+          <label for="Telefono">Télefono de contacto</label>
+          <input type="text" id="Telefono" name="Telefono" placeholder="Ingrese telefono" required />
+
+          <label for="Evento">Tipo de evento</label>
+          <input type="text" id="Evento" name="Evento" placeholder="Ingrese tipo de evento" required />
+
+          <label for="Lugar">Lugar del evento</label>
+          <input type="text" id="Lugar" name="Lugar" placeholder="Ingrese dirección completa" required />
+
+          <label for="Equipo">Equipo o equipos de interes</label>
+          <input type="text" id="Equipo" name="Equipo" placeholder="Ingrese equipo de interes" required />
+
+        </section>
+
+        <section class="form-section equipment-details" class="box" aria-labelledby="equipment-details-heading">
+          <h2 style="margin-top:2rem;">Detalles de Entrega</h2>
+
+          <label for="preferred-delivery-date">Fecha requerida</label>
+          <input type="date" id="preferred-delivery-date" name="preferred-delivery-date"
+            aria-describedby="preferred-delivery-date-desc" required />
+          <small id="preferred-delivery-date-desc" style="color:#777;">Seleccione una fecha</small>
+
+          <fieldset class="radio-group" aria-describedby="delivery-method-desc">
+            <legend><strong>Soporte técnico</strong></legend>
+            <a>Los equipos son entregados por una persona que acompañará el evento. Puedes agregar si requieres
+              adicionalmente el servicio de soporte, para que el acompañante te brinde sugerencias y apoyo en lo que
+              requieras.
+              Por $50.000 adicionales.
+            </a>
+            <p id="delivery-method-desc" style="color:#777;">Seleccione uno</p>
+            <label><input type="radio" name="delivery-method" value="Con soporte técnico" /> Con soporte
+              técnico.</label><br />
+            <label><input type="radio" name="delivery-method" value="Sin soporte técnico" checked /> Sin soporte
+              técnico.</label>
+          </fieldset>
+          <section class="form-section request-summary" aria-labelledby="request-summary-heading">
+            <h2 id="request-summary-heading">Métodos de pago</h2>
+            <p><strong>Transferencia bancaría</strong> Nequi 3059272296</p>
+            <p><strong>Efectivo:</strong> En el evento con efectivo.</p>
+            <p><strong>Garantia:</strong> Existe un depósito de garantía de hasta el 50%, este será indicado al
+              formalizar el trato.</p>
+
+            <button type="button" class="submit-btn" id="submit-btn">Enviar Solicitud</button>
+          </section>
+        </section>
+      </div>
+    </form>
+  </main>
+  <footer>
+    <div class="footer-content">
+      <p>© 2025 RAЯ BACKLINE. Todos los derechos reservados.</p>
+      <ul class="footer-links" role="list">
+        <li><a href="../3Contacto/Terminos.html">Terminos y condiciones</a></li>
+      </ul>
+      <div class="social-icons" aria-label="Social Media Links">
+        <!-- Facebook SVG icon -->
+        <a href="https://www.facebook.com/people/RAR-Backline/61580618065451/?rdid=t66fT6rvtowv1ZBW&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F173iN1dUJ5%2F"
+          aria-label="Facebook">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path
+              d="M22.675 0h-21.35C.59 0 0 .59 0 1.318v21.364C0 23.41.59 24 1.325 24H12v-9.294H9.294v-3.622H12V8.41c0-2.662 1.628-4.11 4.01-4.11 1.157 0 2.154.086 2.445.124v2.836h-1.679c-1.318 0-1.57.627-1.57 1.546v2.02h3.133l-.408 3.622h-2.726V24h5.344c.735 0 1.325-.59 1.325-1.318V1.318C24 .59 23.41 0 22.675 0z" />
+          </svg>
+        </a>
+        <!-- Instagram SVG icon -->
+        <a href="https://www.instagram.com/juniorcontreras_vivo?igsh=MWpubHFkejlvZTRlYw==" aria-label="Instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path
+              d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+  <script src="/1Catalogo/jquery-migrate-1.4.1.js"></script>
+  <script src="whatsapp-sender.js"></script>
+</body>
+
+</html>
